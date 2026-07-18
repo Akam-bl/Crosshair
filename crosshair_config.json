@@ -1,0 +1,13 @@
+{
+  "color": [
+    255,
+    0,
+    0
+  ],
+  "length": 3.5,
+  "thickness": 1.5,
+  "gap": 3,
+  "opacity": 1.0,
+  "show_dot": false,
+  "dot_size": 3.0
+}
